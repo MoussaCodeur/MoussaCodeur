@@ -16,7 +16,7 @@
 
 - 🎓 En Master 2 ISI à l'**Université Cadi Ayyad**, Marrakech
 - 🔍 Actuellement à la recherche d'un **stage de fin d'études (PFE)**
-- 💻 Full-stack : **Python · PHP · Java/Spring Boot · SQL**
+- 💻 Full-stack : **Python · PHP · Java· HTML·CSS  SQL**
 - 📊 Intéressé par la **Data Analysis** et la modélisation de systèmes (Merise / UML)
 - 🌱 En veille constante sur les nouvelles technologies et l'IA
 - ⚡ Centres d'intérêt : sport, entrepreneuriat, veille technologique
@@ -29,17 +29,14 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
 **Bases de données**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
 
 **Infrastructure & Réseaux**
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
 
